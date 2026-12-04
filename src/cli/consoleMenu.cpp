@@ -1,6 +1,8 @@
 #include <iostream>
 #include "cli/consolePrinter.h"
 #include "core/scanDir.h"
+#include "core/scanTemp.h"
+
 
 void consoleMenu(int num){
     std::wstring input;
@@ -25,6 +27,7 @@ void consoleMenu(int num){
         
     case 4:
         std::cout<<"Find Temporary Files..."<<std::endl;
+        scanTemp();
         break;
         
     case 5:
