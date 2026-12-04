@@ -1,0 +1,2026 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --c++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--c++'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --ec++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--ec++'; did you mean '-Weffc++'?
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+      
+      The output was:
+      1
+      g++.exe: warning: '-mcpu=' is deprecated; use '-mtune=' or '-march=' instead
+      g++.exe: error: unrecognized command-line option '--target=arm-arm-none-eabi'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c;-I__does_not_exist__ 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --c++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--c++'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --ec++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--ec++'; did you mean '-Weffc++'?
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+      
+      The output was:
+      1
+      g++.exe: warning: '-mcpu=' is deprecated; use '-mtune=' or '-march=' instead
+      g++.exe: error: unrecognized command-line option '--target=arm-arm-none-eabi'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c;-I__does_not_exist__ 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:86 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+      g++.exe: fatal error: no input files
+      compilation terminated.
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:86 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+      g++.exe: fatal error: no input files
+      compilation terminated.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/KeePassXC/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Espressif/tools/python/"
+      - "C:/Espressif/tools/python/Scripts/"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/"
+      - "C:/Users/Lenovo User/.local/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/MinGW/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/"
+      - "C:/ffmpeg/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/"
+      - "C:/Program Files/NASM/"
+      - "C:/apache-maven-3.10.0/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/ar.com"
+    found: "C:/msys64/ucrt64/bin/ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/KeePassXC/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Espressif/tools/python/"
+      - "C:/Espressif/tools/python/Scripts/"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/"
+      - "C:/Users/Lenovo User/.local/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/MinGW/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/"
+      - "C:/ffmpeg/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/"
+      - "C:/Program Files/NASM/"
+      - "C:/apache-maven-3.10.0/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/ranlib.com"
+    found: "C:/msys64/ucrt64/bin/ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/KeePassXC/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Espressif/tools/python/"
+      - "C:/Espressif/tools/python/Scripts/"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/"
+      - "C:/Users/Lenovo User/.local/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/MinGW/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/"
+      - "C:/ffmpeg/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/"
+      - "C:/Program Files/NASM/"
+      - "C:/apache-maven-3.10.0/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/strip.com"
+    found: "C:/msys64/ucrt64/bin/strip.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/KeePassXC/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Espressif/tools/python/"
+      - "C:/Espressif/tools/python/Scripts/"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/"
+      - "C:/Users/Lenovo User/.local/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/MinGW/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/"
+      - "C:/ffmpeg/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/"
+      - "C:/Program Files/NASM/"
+      - "C:/apache-maven-3.10.0/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/ld.com"
+    found: "C:/msys64/ucrt64/bin/ld.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/KeePassXC/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Espressif/tools/python/"
+      - "C:/Espressif/tools/python/Scripts/"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/"
+      - "C:/Users/Lenovo User/.local/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/MinGW/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/"
+      - "C:/ffmpeg/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/"
+      - "C:/Program Files/NASM/"
+      - "C:/apache-maven-3.10.0/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/nm.com"
+    found: "C:/msys64/ucrt64/bin/nm.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/KeePassXC/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Espressif/tools/python/"
+      - "C:/Espressif/tools/python/Scripts/"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/"
+      - "C:/Users/Lenovo User/.local/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/MinGW/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/"
+      - "C:/ffmpeg/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/"
+      - "C:/Program Files/NASM/"
+      - "C:/apache-maven-3.10.0/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/objdump.com"
+    found: "C:/msys64/ucrt64/bin/objdump.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/KeePassXC/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Espressif/tools/python/"
+      - "C:/Espressif/tools/python/Scripts/"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/"
+      - "C:/Users/Lenovo User/.local/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/MinGW/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/"
+      - "C:/ffmpeg/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/"
+      - "C:/Program Files/NASM/"
+      - "C:/apache-maven-3.10.0/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/objcopy.com"
+    found: "C:/msys64/ucrt64/bin/objcopy.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/KeePassXC/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Espressif/tools/python/"
+      - "C:/Espressif/tools/python/Scripts/"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/"
+      - "C:/Users/Lenovo User/.local/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/MinGW/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/"
+      - "C:/ffmpeg/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/"
+      - "C:/Program Files/NASM/"
+      - "C:/apache-maven-3.10.0/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/readelf.com"
+    found: "C:/msys64/ucrt64/bin/readelf.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/KeePassXC/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Espressif/tools/python/"
+      - "C:/Espressif/tools/python/Scripts/"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/"
+      - "C:/Users/Lenovo User/.local/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/MinGW/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/"
+      - "C:/ffmpeg/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/"
+      - "C:/Program Files/NASM/"
+      - "C:/apache-maven-3.10.0/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/dlltool.com"
+    found: "C:/msys64/ucrt64/bin/dlltool.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/KeePassXC/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Espressif/tools/python/"
+      - "C:/Espressif/tools/python/Scripts/"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/"
+      - "C:/Users/Lenovo User/.local/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/MinGW/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/"
+      - "C:/ffmpeg/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/"
+      - "C:/Program Files/NASM/"
+      - "C:/apache-maven-3.10.0/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/addr2line.com"
+    found: "C:/msys64/ucrt64/bin/addr2line.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/KeePassXC/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Espressif/tools/python/"
+      - "C:/Espressif/tools/python/Scripts/"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/"
+      - "C:/Users/Lenovo User/.local/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/MinGW/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/"
+      - "C:/ffmpeg/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/"
+      - "C:/Program Files/NASM/"
+      - "C:/apache-maven-3.10.0/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/tapi.com"
+      - "C:/msys64/ucrt64/bin/tapi.exe"
+      - "C:/msys64/ucrt64/bin/tapi"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/tapi.com"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/tapi.exe"
+      - "C:/Users/Lenovo User/.vscode/extensions/vadimcn.vscode-lldb-1.12.2/bin/tapi"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi"
+      - "C:/Windows/System32/tapi.com"
+      - "C:/Windows/System32/tapi.exe"
+      - "C:/Windows/System32/tapi"
+      - "C:/Windows/tapi.com"
+      - "C:/Windows/tapi.exe"
+      - "C:/Windows/tapi"
+      - "C:/Windows/System32/wbem/tapi.com"
+      - "C:/Windows/System32/wbem/tapi.exe"
+      - "C:/Windows/System32/wbem/tapi"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi"
+      - "C:/Windows/System32/OpenSSH/tapi.com"
+      - "C:/Windows/System32/OpenSSH/tapi.exe"
+      - "C:/Windows/System32/OpenSSH/tapi"
+      - "C:/Program Files/Git/cmd/tapi.com"
+      - "C:/Program Files/Git/cmd/tapi.exe"
+      - "C:/Program Files/Git/cmd/tapi"
+      - "C:/Program Files/CMake/bin/tapi.com"
+      - "C:/Program Files/CMake/bin/tapi.exe"
+      - "C:/Program Files/CMake/bin/tapi"
+      - "C:/Program Files/KeePassXC/tapi.com"
+      - "C:/Program Files/KeePassXC/tapi.exe"
+      - "C:/Program Files/KeePassXC/tapi"
+      - "C:/Program Files/nodejs/tapi.com"
+      - "C:/Program Files/nodejs/tapi.exe"
+      - "C:/Program Files/nodejs/tapi"
+      - "C:/Program Files/dotnet/tapi.com"
+      - "C:/Program Files/dotnet/tapi.exe"
+      - "C:/Program Files/dotnet/tapi"
+      - "C:/Espressif/tools/python/tapi.com"
+      - "C:/Espressif/tools/python/tapi.exe"
+      - "C:/Espressif/tools/python/tapi"
+      - "C:/Espressif/tools/python/Scripts/tapi.com"
+      - "C:/Espressif/tools/python/Scripts/tapi.exe"
+      - "C:/Espressif/tools/python/Scripts/tapi"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/tapi.com"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/tapi.exe"
+      - "C:/Users/Lenovo User/.espressif/eim_gui/tapi"
+      - "C:/Users/Lenovo User/.local/bin/tapi.com"
+      - "C:/Users/Lenovo User/.local/bin/tapi.exe"
+      - "C:/Users/Lenovo User/.local/bin/tapi"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/tapi.com"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/tapi.exe"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WindowsApps/tapi"
+      - "C:/MinGW/bin/tapi.com"
+      - "C:/MinGW/bin/tapi.exe"
+      - "C:/MinGW/bin/tapi"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/tapi.com"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/tapi.exe"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Microsoft VS Code/bin/tapi"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/tapi.com"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/tapi.exe"
+      - "C:/Program Files/JetBrains/CLion 2026.1/bin/tapi"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/tapi.com"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/tapi.exe"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/tapi"
+      - "C:/ffmpeg/bin/tapi.com"
+      - "C:/ffmpeg/bin/tapi.exe"
+      - "C:/ffmpeg/bin/tapi"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/tapi.com"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/tapi.exe"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/cursor/resources/app/bin/tapi"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/tapi.com"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/tapi.exe"
+      - "C:/Users/Lenovo User/AppData/Local/Microsoft/WinGet/Links/tapi"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/tapi.com"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/tapi.exe"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/Ollama/tapi"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/tapi.com"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/tapi.exe"
+      - "C:/Users/Lenovo User/AppData/Roaming/npm/tapi"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/tapi.com"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/tapi.exe"
+      - "C:/Users/Lenovo User/AppData/Local/Programs/DockerDesktop/resources/bin/tapi"
+      - "C:/Program Files/NASM/tapi.com"
+      - "C:/Program Files/NASM/tapi.exe"
+      - "C:/Program Files/NASM/tapi"
+      - "C:/apache-maven-3.10.0/bin/tapi.com"
+      - "C:/apache-maven-3.10.0/bin/tapi.exe"
+      - "C:/apache-maven-3.10.0/bin/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Lenovo User\\.vscode\\extensions\\vadimcn.vscode-lldb-1.12.2\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\KeePassXC\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Espressif\\tools\\python"
+        - "C:\\Espressif\\tools\\python\\Scripts"
+        - "C:\\Users\\Lenovo User\\.espressif\\eim_gui"
+        - "C:\\Users\\Lenovo User\\.local\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\CLion 2026.1\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1-full_build\\bin"
+        - "C:\\ffmpeg\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Lenovo User\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Lenovo User\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin"
+        - "C:\\Program Files\\NASM"
+        - "C:\\apache-maven-3.10.0\\bin"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "D:/MemoryTracker/build-new/CMakeFiles/CMakeScratch/TryCompile-kva461"
+      binary: "D:/MemoryTracker/build-new/CMakeFiles/CMakeScratch/TryCompile-kva461"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: ""
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/MemoryTracker/build-new/CMakeFiles/CMakeScratch/TryCompile-kva461'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_a3fe3
+        [1/2] C:\\msys64\\ucrt64\\bin\\g++.exe    -o CMakeFiles\\cmTC_a3fe3.dir\\CMakeCXXCompilerABI.cpp.obj -c "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+        FAILED: [code=1] CMakeFiles/cmTC_a3fe3.dir/CMakeCXXCompilerABI.cpp.obj 
+        C:\\msys64\\ucrt64\\bin\\g++.exe    -o CMakeFiles\\cmTC_a3fe3.dir\\CMakeCXXCompilerABI.cpp.obj -c "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:56 (try_compile)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Check for working CXX compiler: C:/msys64/ucrt64/bin/g++.exe"
+    directories:
+      source: "D:/MemoryTracker/build-new/CMakeFiles/CMakeScratch/TryCompile-hklmmv"
+      binary: "D:/MemoryTracker/build-new/CMakeFiles/CMakeScratch/TryCompile-hklmmv"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: ""
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_COMPILER_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/MemoryTracker/build-new/CMakeFiles/CMakeScratch/TryCompile-hklmmv'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_02ff9
+        [1/2] C:\\msys64\\ucrt64\\bin\\g++.exe    -o CMakeFiles\\cmTC_02ff9.dir\\testCXXCompiler.cxx.obj -c D:\\MemoryTracker\\build-new\\CMakeFiles\\CMakeScratch\\TryCompile-hklmmv\\testCXXCompiler.cxx
+        FAILED: [code=1] CMakeFiles/cmTC_02ff9.dir/testCXXCompiler.cxx.obj 
+        C:\\msys64\\ucrt64\\bin\\g++.exe    -o CMakeFiles\\cmTC_02ff9.dir\\testCXXCompiler.cxx.obj -c D:\\MemoryTracker\\build-new\\CMakeFiles\\CMakeScratch\\TryCompile-hklmmv\\testCXXCompiler.cxx
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+...

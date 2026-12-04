@@ -1,0 +1,4 @@
+D:/MemoryTracker/build-ninja/CMakeFiles/MemoryTrackerCore.dir
+D:/MemoryTracker/build-ninja/CMakeFiles/MemoryTracker.dir
+D:/MemoryTracker/build-ninja/CMakeFiles/edit_cache.dir
+D:/MemoryTracker/build-ninja/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,11 @@
+# ninja log v7
+43	2236	8151686525721490	CMakeFiles/MemoryTrackerCore.dir/src/cli/consoleMenu.cpp.obj	3f4402d390ad1af
+57	2267	8151682401194416	CMakeFiles/MemoryTrackerCore.dir/src/cli/consolePrinter.cpp.obj	69cf292dfb2c3a6c
+1208	1381	8151694564071323	libMemoryTrackerCore.a	cad9781679975258
+74	2108	8151682401366433	CMakeFiles/MemoryTracker.dir/src/cli/main.cpp.obj	7513c941ec03c5d0
+1381	1616	8151694565800525	D:/MemoryTracker/bin/MemoryTracker.exe	bd6d9da8ea0e47df
+65	2530	8148178466514864	CMakeFiles/MemoryTrackerCore.dir/src/platform/windows/WindowsDrive.cpp.obj	26b36151b4303519
+33	1207	8151694552318403	CMakeFiles/MemoryTrackerCore.dir/src/core/scanDir.cpp.obj	db4aef99f99b1df0
+60	1617	8177472157799951	CMakeFiles/MemoryTrackerCore.dir/src/core/scanDir.cpp.obj	db4aef99f99b1df0
+1619	2058	8177472173383704	libMemoryTrackerCore.a	cad9781679975258
+2058	2657	8177472177776129	D:/MemoryTracker/bin/MemoryTracker.exe	bd6d9da8ea0e47df

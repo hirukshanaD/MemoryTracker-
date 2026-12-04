@@ -1,0 +1,3 @@
+D:/MemoryTracker/build/CMakeFiles/MemoryTracker.dir
+D:/MemoryTracker/build/CMakeFiles/edit_cache.dir
+D:/MemoryTracker/build/CMakeFiles/rebuild_cache.dir
