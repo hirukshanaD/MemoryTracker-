@@ -89,6 +89,15 @@ build CMakeFiles/MemoryTrackerCore.dir/src/core/scanTemp.cpp.obj: CXX_COMPILER__
   OBJECT_FILE_DIR = CMakeFiles\MemoryTrackerCore.dir\src\core
   TARGET_SUPPORT_DIR = CMakeFiles\MemoryTrackerCore.dir
 
+build CMakeFiles/MemoryTrackerCore.dir/src/core/scanDuplicate.cpp.obj: CXX_COMPILER__MemoryTrackerCore_unscanned_ D$:/MemoryTracker/src/core/scanDuplicate.cpp || cmake_object_order_depends_target_MemoryTrackerCore
+  DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
+  DEP_FILE = CMakeFiles\MemoryTrackerCore.dir\src\core\scanDuplicate.cpp.obj.d
+  FLAGS = -std=c++20 -Wall -Wextra -Wpedantic
+  INCLUDES = -ID:/MemoryTracker/include
+  OBJECT_DIR = CMakeFiles\MemoryTrackerCore.dir
+  OBJECT_FILE_DIR = CMakeFiles\MemoryTrackerCore.dir\src\core
+  TARGET_SUPPORT_DIR = CMakeFiles\MemoryTrackerCore.dir
+
 
 # =============================================================================
 # Link build statements for STATIC_LIBRARY target MemoryTrackerCore
@@ -97,7 +106,7 @@ build CMakeFiles/MemoryTrackerCore.dir/src/core/scanTemp.cpp.obj: CXX_COMPILER__
 #############################################
 # Link the static library libMemoryTrackerCore.a
 
-build libMemoryTrackerCore.a: CXX_STATIC_LIBRARY_LINKER__MemoryTrackerCore_ CMakeFiles/MemoryTrackerCore.dir/src/cli/consoleMenu.cpp.obj CMakeFiles/MemoryTrackerCore.dir/src/cli/consolePrinter.cpp.obj CMakeFiles/MemoryTrackerCore.dir/src/platform/windows/WindowsDrive.cpp.obj CMakeFiles/MemoryTrackerCore.dir/src/core/scanDir.cpp.obj CMakeFiles/MemoryTrackerCore.dir/src/core/scanTemp.cpp.obj
+build libMemoryTrackerCore.a: CXX_STATIC_LIBRARY_LINKER__MemoryTrackerCore_ CMakeFiles/MemoryTrackerCore.dir/src/cli/consoleMenu.cpp.obj CMakeFiles/MemoryTrackerCore.dir/src/cli/consolePrinter.cpp.obj CMakeFiles/MemoryTrackerCore.dir/src/platform/windows/WindowsDrive.cpp.obj CMakeFiles/MemoryTrackerCore.dir/src/core/scanDir.cpp.obj CMakeFiles/MemoryTrackerCore.dir/src/core/scanTemp.cpp.obj CMakeFiles/MemoryTrackerCore.dir/src/core/scanDuplicate.cpp.obj
   OBJECT_DIR = CMakeFiles\MemoryTrackerCore.dir
   POST_BUILD = cd .
   PRE_LINK = cd .

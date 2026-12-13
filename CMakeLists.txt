@@ -29,6 +29,7 @@ add_library(MemoryTrackerCore STATIC
     src/platform/windows/WindowsDrive.cpp
     src/core/scanDir.cpp
     src/core/scanTemp.cpp
+    src/core/scanDuplicate.cpp
     # Add these when implemented:
     # src/core/DriveManager.cpp
     # src/core/DiskScanner.cpp

@@ -2,6 +2,7 @@
 #include "cli/consolePrinter.h"
 #include "core/scanDir.h"
 #include "core/scanTemp.h"
+#include "core/scanDuplicate.h"
 
 
 void consoleMenu(int num){
@@ -32,6 +33,9 @@ void consoleMenu(int num){
         
     case 5:
         std::cout<<"Find Duplicate Files..."<<std::endl;
+        std::wcout << L"Enter folder path:(C:\\ , D:\\) ";
+        std::getline(std::wcin >> std::ws, input);
+        scanDuplicate(input);
         break;    
 
     case 0:
